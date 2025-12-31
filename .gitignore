@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Local SQLite DB
+wealth_ai.db
+
+# OS / Editor
+.DS_Store
+.vscode/
